@@ -4,4 +4,4 @@ mypy==2.5.0
 pytest==9.2.0
 sphinx==9.2.0
 sphinx_testing==1.0.1
-types-docutils==0.23.2.20261219
+types-docutils==0.23.2.20261229
